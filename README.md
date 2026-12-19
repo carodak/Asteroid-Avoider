@@ -19,17 +19,12 @@ https://github.com/carodak/Asteroid-Avoider/assets/25282715/3d6296ee-beba-4caf-a
 - Unity Ads
 
 ## Features
-🚀 Spacefaring Adventure: Navigate your spaceship through an obstacle-filled field.
-
-🔄 Endless Challenge: Test your skills with endless gameplay, aiming for the highest score.
-
-💔 Quick Restart: Instantly restart the game upon collision, points reset to zero.
-
-💼 Ad Continuation: Watch an ad to continue the game without losing points.
-
-📈 High Score Tracking: Save and showcase your best scores.
-
-📋 Sleek Menu Design: User-friendly interface for seamless navigation.
+- Navigate your spaceship through an obstacle-filled field.
+- Test your skills with endless gameplay, aiming for the highest score.
+- Instantly restart the game upon collision, points reset to zero.
+- Watch an ad to continue the game without losing points.
+- Save and showcase your best scores.
+- User-friendly interface for seamless navigation.
 
 ## Installation
 1. Download this github project
